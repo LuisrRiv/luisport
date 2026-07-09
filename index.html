@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luis Angel Rivera Pozos | Director de Marketing & Escalabilidad B2B</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portafolio Profesional de Luis Angel Rivera Pozos. Director de Marketing con enfoque en rentabilidad, gestión de inversiones de alto impacto, dirección de equipos nacionales y escalabilidad de negocios.">
+    <meta name="keywords" content="Marketing Director, Luis Angel Rivera Pozos, ROI, Publicidad, Dirección de Marketing, Auto y Varo, Leads, Escalabilidad">
+    <meta name="author" content="Luis Angel Rivera Pozos">
+    
+    <!-- Google Fonts: Inter & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#030712',
+                            card: '#0b1329',
+                            accent: '#3b82f6', // Electric Blue
+                            success: '#10b981', // Emerald Green
+                            muted: '#9ca3af'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px rgba(16, 185, 129, 0.2), 0 0 10px rgba(59, 130, 246, 0.2)' },
+                            '100%': { boxShadow: '0 0 20px rgba(16, 185, 129, 0.6), 0 0 30px rgba(59, 130, 246, 0.6)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome for additional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030712;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f2937;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+        .glass-panel {
+            background: rgba(11, 19, 41, 0.65);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 25px rgba(16, 185, 129, 0.25);
+            border-color: rgba(16, 185, 129, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white font-sans overflow-x-hidden">
+
+    <!-- Background Gradient Grids -->
+    <div class="absolute top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-emerald-500/10 blur-[120px]"></div>
+        <div class="absolute top-[30%] right-[-10%] w-[60%] h-[60%] rounded-full bg-blue-500/10 blur-[150px]"></div>
+        <div class="absolute bottom-[10%] left-[20%] w-[40%] h-[40%] rounded-full bg-emerald-600/5 blur-[100px]"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-white/5 transition-all duration-300">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-brand-accent to-brand-success flex items-center justify-center font-display font-bold text-xl text-white shadow-lg shadow-emerald-500/20">
+                    LR
+                </div>
+                <div>
+                    <span class="font-display font-bold text-lg tracking-wide block">Luis Angel Rivera</span>
+                    <span class="text-xs text-brand-success font-semibold tracking-widest uppercase">Marketing Director</span>
+                </div>
+            </div>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
+                <a href="#hero" class="hover:text-brand-success transition">Inicio</a>
+                <a href="#metrics" class="hover:text-brand-success transition">Métricas</a>
+                <a href="#timeline" class="hover:text-brand-success transition">Trayectoria</a>
+                <a href="#success-cases" class="hover:text-brand-success transition">Casos de Éxito</a>
+                <a href="#skills" class="hover:text-brand-success transition">Habilidades</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-brand-success hover:text-brand-dark transition-all duration-300 border border-white/10 hover:border-transparent">Agendar Consultoría</a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="md:hidden text-gray-300 focus:outline-none" aria-label="Toggle Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 pt-2 flex flex-col space-y-4 border-t border-white/5 bg-brand-dark/95">
+            <a href="#hero" class="text-gray-300 hover:text-brand-success transition py-1">Inicio</a>
+            <a href="#metrics" class="text-gray-300 hover:text-brand-success transition py-1">Métricas</a>
+            <a href="#timeline" class="text-gray-300 hover:text-brand-success transition py-1">Trayectoria</a>
+            <a href="#success-cases" class="text-gray-300 hover:text-brand-success transition py-1">Casos de Éxito</a>
+            <a href="#skills" class="text-gray-300 hover:text-brand-success transition py-1">Habilidades</a>
+            <a href="#contact" class="w-full text-center py-3 rounded-lg bg-brand-success text-brand-dark font-semibold transition">Agendar Consultoría</a>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="relative z-10 max-w-7xl mx-auto px-6">
+
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-[85vh] flex flex-col justify-center py-12 md:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Details -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-brand-success text-sm font-semibold">
+                        <span class="w-2 h-2 rounded-full bg-brand-success animate-pulse"></span>
+                        <span>Publicista y Relacionista Público • Inglés B2</span>
+                    </div>
+                    
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Escalabilidad, <br class="hidden sm:inline">
+                        <span class="bg-gradient-to-r from-brand-accent via-blue-400 to-brand-success bg-clip-text text-transparent">Liderazgo</span> y <br>
+                        <span class="relative">
+                            Retorno de Inversión
+                            <span class="absolute bottom-1 left-0 w-full h-[6px] bg-brand-success/30 -z-10"></span>
+                        </span>
+                    </h1>
+                    
+                    <p class="text-gray-300 text-lg md:text-xl max-w-2xl font-light leading-relaxed">
+                        Director de Marketing especializado en el diseño de estrategias digitales de alto impacto, captación masiva de leads comerciales, control de presupuestos publicitarios nacionales y gestión de equipos comerciales en múltiples sucursales con enfoque estricto en rentabilidad financiera.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#contact" class="px-8 py-4 rounded-lg bg-gradient-to-r from-brand-success to-emerald-600 text-brand-dark font-bold text-center shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/40 transform hover:-translate-y-0.5 transition duration-300">
+                            Agendar Consultoría <i class="fa-solid fa-arrow-trend-up ml-2"></i>
+                        </a>
+                        <a href="Curriculum_Luis_Rivera_Pozos.pdf" download="Curriculum_Luis_Rivera_Pozos.pdf" class="px-8 py-4 rounded-lg bg-white/5 hover:bg-white/10 text-white font-semibold text-center border border-white/10 hover:border-white/20 transition duration-300">
+                            Descargar CV <i class="fa-solid fa-download ml-2 text-xs text-brand-success"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Graphic UI Mockup / Visual Fact -->
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="w-full max-w-md glass-panel p-6 rounded-2xl relative shadow-2xl shadow-blue-500/10 border border-white/10">
+                        <!-- Top header control bar -->
+                        <div class="flex justify-between items-center mb-6">
+                            <div class="flex space-x-2">
+                                <div class="w-3 h-3 rounded-full bg-red-500/70"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-500/70"></div>
+                                <div class="w-3 h-3 rounded-full bg-green-500/70"></div>
+                            </div>
+                            <span class="text-xs text-brand-muted uppercase tracking-wider font-mono">Performance_Dashboard_2026.exe</span>
+                        </div>
+                        
+                        <!-- Visual metric card inside Hero -->
+                        <div class="space-y-6">
+                            <div class="p-4 bg-white/5 rounded-xl border border-white/5">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="text-xs text-brand-muted">Retorno Neto Promedio (ROI)</span>
+                                    <span class="text-brand-success text-xs font-bold font-mono">+180%</span>
+                                </div>
+                                <div class="text-3xl font-display font-bold">+200% ROI</div>
+                                <div class="w-full bg-gray-800 h-2 rounded-full mt-3 overflow-hidden">
+                                    <div class="bg-gradient-to-r from-brand-accent to-brand-success h-2 rounded-full w-[85%]"></div>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-3 bg-white/5 rounded-xl border border-white/5">
+                                    <span class="text-xs text-brand-muted block mb-1">Inversión Digital</span>
+                                    <span class="text-lg font-bold block font-mono text-blue-400">$170k <span class="text-xs text-white">/mes</span></span>
+                                </div>
+                                <div class="p-3 bg-white/5 rounded-xl border border-white/5">
+                                    <span class="text-xs text-brand-muted block mb-1">Ingreso Generado</span>
+                                    <span class="text-lg font-bold block font-mono text-emerald-400">+$20M MXN</span>
+                                </div>
+                            </div>
+
+                            <!-- Small list of active nodes visual -->
+                            <div class="p-4 bg-white/5 rounded-xl border border-white/5 font-mono text-[11px] space-y-1 text-gray-300">
+                                <div class="text-brand-success uppercase font-semibold text-[10px] tracking-wider mb-2">FORMACIÓN DESTACADA</div>
+                                <div>• Lic. en Publicidad y Relaciones Públicas</div>
+                                <div class="text-brand-muted pl-3">Universidad Veracruzana | 2023</div>
+                                <div class="pt-1">• Dip. en Marketing Digital para Ventas</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics Section (Hard Facts) -->
+        <section id="metrics" class="py-12 scroll-mt-24">
+            <div class="glass-panel rounded-2xl p-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative overflow-hidden">
+                <!-- Decorative background line -->
+                <div class="absolute top-1/2 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-y-1/2 hidden lg:block"></div>
+                
+                <!-- Metric 1 -->
+                <div class="flex items-start space-x-4 relative z-10">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brand-success text-xl">
+                        <i class="fa-solid fa-money-bill-trend-up"></i>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-display font-extrabold text-white font-mono tracking-tight">+$20M</span>
+                        <span class="block text-xs uppercase tracking-wider text-brand-muted font-semibold mt-1">Pesos Generados</span>
+                        <p class="text-xs text-gray-400 mt-1">Ingresos históricos atribuidos directamente a la estrategia digital.</p>
+                    </div>
+                </div>
+                
+                <!-- Metric 2 -->
+                <div class="flex items-start space-x-4 relative z-10">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-brand-accent text-xl">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-display font-extrabold text-white font-mono tracking-tight">100%-200%</span>
+                        <span class="block text-xs uppercase tracking-wider text-brand-muted font-semibold mt-1">Retorno de Inversión (ROI)</span>
+                        <p class="text-xs text-gray-400 mt-1">Beneficios constantes sobre la inversión publicitaria mensual.</p>
+                    </div>
+                </div>
+                
+                <!-- Metric 3 -->
+                <div class="flex items-start space-x-4 relative z-10">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brand-success text-xl">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-display font-extrabold text-white font-mono tracking-tight">$170,000</span>
+                        <span class="block text-xs uppercase tracking-wider text-brand-muted font-semibold mt-1">Presupuesto Mensual</span>
+                        <p class="text-xs text-gray-400 mt-1">Gestión optimizada de pauta publicitaria en Meta y canales digitales.</p>
+                    </div>
+                </div>
+                
+                <!-- Metric 4 -->
+                <div class="flex items-start space-x-4 relative z-10">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-brand-accent text-xl">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div>
+                        <span class="block text-3xl font-display font-extrabold text-white font-mono tracking-tight">16+ CMs</span>
+                        <span class="block text-xs uppercase tracking-wider text-brand-muted font-semibold mt-1">Líderes Coordinados</span>
+                        <p class="text-xs text-gray-400 mt-1">Gestión y control de metas de un equipo nacional de Community Managers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trayectoria de Ascenso (Timeline) -->
+        <section id="timeline" class="py-16 md:py-24 scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-semibold text-brand-success uppercase tracking-widest block">CRECIMIENTO ACELERADO POR RESULTADOS</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Storytelling de Trayectoria y Ascenso</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-brand-accent to-brand-success mx-auto rounded-full"></div>
+                <p class="text-gray-400 text-sm md:text-base">
+                    Una sólida evolución desde el desarrollo de campañas locales de captación y agencias de diseño hasta el liderazgo estratégico de la pauta y la marca a nivel nacional en Auto y Varo.
+                </p>
+            </div>
+            
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Vertical line in center (hidden on small devices, aligned left) -->
+                <div class="absolute left-4 md:left-1/2 top-0 h-full w-[2px] bg-gradient-to-b from-brand-accent via-brand-success to-transparent transform md:-translate-x-1/2"></div>
+                
+                <!-- Timeline Item 0: Educación UV -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div class="md:col-start-1 md:text-right pr-0 md:pr-12 pl-12 md:pl-0">
+                        <div class="glass-panel p-6 rounded-2xl glow-hover transition-all duration-300 relative inline-block text-left w-full">
+                            <!-- Bullet point marker -->
+                            <div class="absolute left-[-23px] md:left-auto md:right-[-23px] top-8 w-6 h-6 rounded-full bg-brand-dark border-4 border-blue-500/40 z-20 flex items-center justify-center">
+                                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                            </div>
+                            <span class="text-xs font-semibold text-brand-accent font-mono">2019 - 2023</span>
+                            <h3 class="font-display text-xl font-bold mt-1 text-white">Licenciatura en Publicidad y Relaciones Públicas</h3>
+                            <span class="inline-block px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 text-[10px] uppercase font-mono mt-1 font-semibold">Universidad Veracruzana</span>
+                            <p class="text-sm text-gray-400 mt-3 leading-relaxed">
+                                Formación académica enfocada en comunicación estratégica, marketing digital, relaciones públicas institucionales y gestión comercial. Sentando las bases de la optimización analítica.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 0.5: DSN Creativo -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div class="md:col-start-2 pl-12 pr-0">
+                        <div class="glass-panel p-6 rounded-2xl glow-hover transition-all duration-300 relative inline-block text-left w-full">
+                            <!-- Bullet point marker -->
+                            <div class="absolute left-[-23px] top-8 w-6 h-6 rounded-full bg-brand-dark border-4 border-blue-500/40 z-20 flex items-center justify-center">
+                                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                            </div>
+                            <span class="text-xs font-semibold text-brand-success font-mono">2022 - 2023</span>
+                            <h3 class="font-display text-xl font-bold mt-1 text-white">Publicista Senior</h3>
+                            <span class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] uppercase font-mono mt-1 font-semibold">DSN Creativo</span>
+                            <p class="text-sm text-gray-400 mt-3 leading-relaxed font-light">
+                                Dirección y manejo de un equipo de **7 personas auxiliares** en distintas áreas del desarrollo publicitario. Creación de campañas integrales y producción de contenido audiovisual de alto rendimiento para redes sociales enfocado en leads.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 0.7: Nova Clinica -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div class="md:col-start-1 md:text-right pr-0 md:pr-12 pl-12 md:pl-0">
+                        <div class="glass-panel p-6 rounded-2xl glow-hover transition-all duration-300 relative inline-block text-left w-full">
+                            <!-- Bullet point marker -->
+                            <div class="absolute left-[-23px] md:left-auto md:right-[-23px] top-8 w-6 h-6 rounded-full bg-brand-dark border-4 border-blue-500/40 z-20 flex items-center justify-center">
+                                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                            </div>
+                            <span class="text-xs font-semibold text-brand-accent font-mono">2024</span>
+                            <h3 class="font-display text-xl font-bold mt-1 text-white">Publicista & Community Manager</h3>
+                            <span class="inline-block px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 text-[10px] uppercase font-mono mt-1 font-semibold">Nova Clínica</span>
+                            <p class="text-sm text-gray-400 mt-3 leading-relaxed">
+                                Diseño de campañas publicitarias enfocadas estrictamente en la conversión y cierre de ventas médicas. Planificación de contenido estratégico audiovisual y captación de clientes de alto valor adquisitivo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 1 -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div class="md:col-start-2 pl-12 pr-0">
+                        <div class="glass-panel p-6 rounded-2xl glow-hover transition-all duration-300 relative inline-block text-left w-full">
+                            <!-- Bullet point marker -->
+                            <div class="absolute left-[-23px] top-8 w-6 h-6 rounded-full bg-brand-dark border-4 border-brand-accent z-20 flex items-center justify-center">
+                                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                            </div>
+                            <span class="text-xs font-semibold text-brand-success font-mono">SEPTIEMBRE 2024</span>
+                            <h3 class="font-display text-xl font-bold mt-1 text-white">Ingreso a Auto y Varo (CM)</h3>
+                            <span class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] uppercase font-mono mt-1 font-semibold">Auto y Varo</span>
+                            <p class="text-sm text-gray-400 mt-3 leading-relaxed">
+                                Asumiendo el rol táctico para la creación de contenidos orgánicos, optimización de pauta inicial de captación y estructuración de respuestas automatizadas en canales locales.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                    <div class="md:col-start-1 md:text-right pr-0 md:pr-12 pl-12 md:pl-0">
+                        <div class="glass-panel p-6 rounded-2xl glow-hover transition-all duration-300 relative inline-block text-left w-full">
+                            <!-- Bullet point marker -->
+                            <div class="absolute left-[-23px] md:left-auto md:right-[-23px] top-8 w-6 h-6 rounded-full bg-brand-dark border-4 border-brand-success z-20 flex items-center justify-center">
+                                <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                            </div>
+                            <span class="text-xs font-semibold text-brand-success font-mono">ENERO 2025</span>
+                            <h3 class="font-display text-xl font-bold mt-1 text-white">Ascenso a Gerente Nacional de CMs</h3>
+                            <span class="inline-block px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] uppercase font-mono mt-1 font-semibold">Liderazgo Regional</span>
+                            <p class="text-sm text-gray-400 mt-3 leading-relaxed font-light">
+                                Ascenso estratégico por desempeño. Coordinación operativa de un equipo nacional de **16 Community Managers** en **9 ciudades y regiones críticas**: Monterrey, Querétaro, Zapopan, Puebla, Xalapa, Guadalajara, Tlaxcala, Córdoba y San Juan del Río. Establecimiento de KPIs, automatización del funnel de ventas y control de metas de prospección.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="relative grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="md:col-start-2 pl-12 pr-0">
+                        <div class="glass-panel p-6 rounded-2xl border border-emerald-500/40 shadow-lg shadow-emerald-500/5 glow-hover transition-all duration-300 relative inline-block text-left w-full bg-gradient-to-br from-brand-card to-emerald-950/20">
+                            <!-- Bullet point marker -->
+                            <div class="absolute left-[-23px] top-8 w-6 h-6 rounded-full bg-brand-dark border-4 border-emerald-400 z-20 flex items-center justify-center">
+                                <div class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></div>
+                            </div>
+                            <span class="text-xs font-semibold text-brand-success font-mono">OCTUBRE 2025 - PRESENTE</span>
+                            <h3 class="font-display text-2xl font-extrabold mt-1 text-white">Director de Marketing</h3>
+                            <span class="inline-block px-2 py-0.5 rounded bg-emerald-500/20 text-brand-success text-[10px] uppercase font-mono mt-1 font-bold">Dirección C-Level</span>
+                            <p class="text-sm text-gray-300 mt-3 leading-relaxed">
+                                Liderazgo de la estrategia digital nacional. Gestión y distribución del presupuesto mensual de pauta de hasta **$170,000 MXN**, supervisión directa de la expansión de sucursales físicas y diseño de funnels que han escalado el volumen de dispersiones de créditos a máximos históricos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Showcase / Excel Data Section -->
+        <section id="success-cases" class="py-16 md:py-24 scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-semibold text-brand-success uppercase tracking-widest block">MÉTRICAS Y ANÁLISIS FINANCIERO</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Dashboard de Operación y Dispersiones</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-brand-accent to-brand-success mx-auto rounded-full"></div>
+                <p class="text-gray-400 text-sm md:text-base">
+                    Visualizaciones reales interactivos generados en base al reporte oficial de dispersiones de créditos mensuales y la cobertura nacional de sucursales en México.
+                </p>
+            </div>
+
+            <!-- Operational Hard Metrics Cards Grid -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="glass-panel p-5 rounded-2xl border-l-4 border-brand-accent">
+                    <span class="text-[10px] text-brand-muted uppercase font-bold tracking-wider block">Ticket Promedio Crédito</span>
+                    <span class="text-2xl font-display font-extrabold block font-mono text-white mt-1">$95,535.90</span>
+                    <span class="text-[10px] text-gray-400 block mt-1">Eficiencia media por crédito colocado.</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl border-l-4 border-brand-success">
+                    <span class="text-[10px] text-brand-muted uppercase font-bold tracking-wider block">Colocación Máxima</span>
+                    <span class="text-2xl font-display font-extrabold block font-mono text-brand-success mt-1">$506,000.00</span>
+                    <span class="text-[10px] text-gray-400 block mt-1">Récord de ticket único en H1 2026.</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl border-l-4 border-brand-accent">
+                    <span class="text-[10px] text-brand-muted uppercase font-bold tracking-wider block">Peak Target Achieved</span>
+                    <span class="text-2xl font-display font-extrabold block font-mono text-white mt-1">115.8%</span>
+                    <span class="text-[10px] text-gray-400 block mt-1">Enero 2026 ($4.03M colocados).</span>
+                </div>
+                <div class="glass-panel p-5 rounded-2xl border-l-4 border-brand-success">
+                    <span class="text-[10px] text-brand-muted uppercase font-bold tracking-wider block">Nuevos Clientes (Placements)</span>
+                    <span class="text-2xl font-display font-extrabold block font-mono text-brand-success mt-1">88.7%</span>
+                    <span class="text-[10px] text-gray-400 block mt-1">+$61.2M colocados en cuentas nuevas.</span>
+                </div>
+            </div>
+
+            <!-- Main Charts Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+                
+                <!-- Chart 1: H1 2026 Monthly Trend -->
+                <div class="lg:col-span-8 glass-panel p-6 rounded-2xl space-y-4">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white">Dispersión Mensual H1 2026</h3>
+                            <span class="text-xs text-brand-muted">Evolución de colocaciones en el primer semestre de 2026</span>
+                        </div>
+                        <span class="text-xs bg-emerald-500/10 text-brand-success px-2 py-1 rounded font-bold font-mono">Total: $17.85M MXN</span>
+                    </div>
+                    
+                    <div class="relative h-[300px] w-full">
+                        <canvas id="monthlyDispersionChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart 3: Placement Type Breakdown -->
+                <div class="lg:col-span-4 glass-panel p-6 rounded-2xl space-y-4">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white">Distribución de Cartera</h3>
+                            <span class="text-xs text-brand-muted">Comportamiento del embudo comercial</span>
+                        </div>
+                    </div>
+
+                    <div class="relative h-[220px] w-full flex justify-center">
+                        <canvas id="placementTypeChart"></canvas>
+                    </div>
+                    
+                    <div class="space-y-2 text-xs pt-2 border-t border-white/5 font-light text-gray-300">
+                        <div class="flex justify-between items-center">
+                            <span><i class="fa-solid fa-circle text-emerald-400 mr-2 text-[8px]"></i> Nuevos Créditos (N):</span>
+                            <span class="font-mono text-white font-semibold">$61.26M (88.7%)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span><i class="fa-solid fa-circle text-blue-400 mr-2 text-[8px]"></i> Reestructuras (R):</span>
+                            <span class="font-mono text-white font-semibold">$3.29M (4.8%)</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span><i class="fa-solid fa-circle text-yellow-500 mr-2 text-[8px]"></i> Ampliaciones (A):</span>
+                            <span class="font-mono text-white font-semibold">$2.47M (3.5%)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Branch Breakdown -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-12">
+                <div class="lg:col-span-12 glass-panel p-6 rounded-2xl space-y-6">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="font-display font-bold text-lg text-white">Rendimiento por Sucursal y Plaza (Junio 2026)</h3>
+                            <span class="text-xs text-brand-muted">Detalle de colocación atribuido a pauta local en el pico de $2.91M</span>
+                        </div>
+                        <span class="text-xs bg-blue-500/10 text-brand-accent px-2 py-1 rounded font-bold">Top Plaza: Xalapa ($655k)</span>
+                    </div>
+
+                    <div class="relative h-[250px] w-full">
+                        <canvas id="branchBreakdownChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mexico Interactive Map Section -->
+            <div class="glass-panel p-8 rounded-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    
+                    <!-- Map description -->
+                    <div class="lg:col-span-4 space-y-6">
+                        <div class="inline-flex items-center space-x-2 text-brand-success text-xs font-bold uppercase tracking-widest">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Cobertura a Nivel Nacional</span>
+                        </div>
+                        
+                        <h3 class="font-display font-extrabold text-2xl">Presencia y Gestión Física</h3>
+                        
+                        <p class="text-gray-300 text-sm leading-relaxed font-light">
+                            Bajo la Dirección y Gerencia Nacional, se coordinan y supervisan activamente las operaciones comerciales y de pauta digital en los estados más estratégicos de la República Mexicana.
+                        </p>
+                        
+                        <!-- List of cities with click action/details -->
+                        <div class="space-y-3 pt-2">
+                            <div class="p-3 bg-white/5 rounded-xl border border-white/5 flex justify-between items-center hover:bg-white/10 transition cursor-pointer" onclick="highlightState('veracruz')">
+                                <span class="font-medium text-sm"><i class="fa-solid fa-circle text-emerald-400 mr-2 text-[8px]"></i> Región Veracruz</span>
+                                <span class="text-xs text-brand-muted">Xalapa (1 & 2), Córdoba, Veracruz Puerto</span>
+                            </div>
+                            <div class="p-3 bg-white/5 rounded-xl border border-white/5 flex justify-between items-center hover:bg-white/10 transition cursor-pointer" onclick="highlightState('nuevoleon')">
+                                <span class="font-medium text-sm"><i class="fa-solid fa-circle text-emerald-400 mr-2 text-[8px]"></i> Región Nuevo León</span>
+                                <span class="text-xs text-brand-muted">Monterrey Terranova, Mty Centro</span>
+                            </div>
+                            <div class="p-3 bg-white/5 rounded-xl border border-white/5 flex justify-between items-center hover:bg-white/10 transition cursor-pointer" onclick="highlightState('queretaro')">
+                                <span class="font-medium text-sm"><i class="fa-solid fa-circle text-emerald-400 mr-2 text-[8px]"></i> Región Querétaro</span>
+                                <span class="text-xs text-brand-muted">Qro 1, Qro 2 Plaza Belén, San Juan del Río</span>
+                            </div>
+                            <div class="p-3 bg-white/5 rounded-xl border border-white/5 flex justify-between items-center hover:bg-white/10 transition cursor-pointer" onclick="highlightState('puebla')">
+                                <span class="font-medium text-sm"><i class="fa-solid fa-circle text-emerald-400 mr-2 text-[8px]"></i> Región Puebla y Tlaxcala</span>
+                                <span class="text-xs text-brand-muted">Puebla 1, Reforma, Cholula, Tlaxcala</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Schematic Visual Map (SVG) -->
+                    <div class="lg:col-span-8 flex justify-center">
+                        <div class="w-full max-w-2xl relative bg-brand-card/50 rounded-2xl p-6 border border-white/5 flex flex-col justify-center items-center">
+                            <!-- Selected state popup widget -->
+                            <div id="state-widget" class="absolute top-4 right-4 bg-brand-dark/95 border border-brand-success/50 p-4 rounded-xl max-w-[250px] shadow-xl z-20 transition-all duration-300 opacity-0 transform translate-y-2 pointer-events-none">
+                                <h4 id="widget-title" class="font-bold text-sm text-brand-success">Veracruz</h4>
+                                <p id="widget-desc" class="text-xs text-gray-400 mt-2">Dispersiones totales constantes superando metas regionales. 4 sucursales activas lideradas por CMs.</p>
+                            </div>
+                            
+                            <!-- Stylized Vector Map of Mexico with regions -->
+                            <svg id="mexico-map" class="w-full h-auto max-h-[400px]" viewBox="0 0 800 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Background grid map lines -->
+                                <path d="M50 80 H750 M50 160 H750 M50 240 H750 M50 320 H750 M50 400 H750" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+                                <path d="M150 50 V430 M280 50 V430 M410 50 V430 M540 50 V430 M670 50 V430" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+                                
+                                <!-- Stylized Mexico Map outline -->
+                                <path d="M120 120 L160 140 L180 130 L220 180 L290 190 L320 220 L370 210 L410 240 L430 260 L450 310 L480 320 L510 350 L560 360 L590 380 L620 370 L650 385 L675 350 L710 360 L730 330 L760 340 L780 310 L750 280 L730 290 L710 250 L680 270 L660 250 L630 270 L610 220 L570 200 L550 170 L510 180 L480 130 L450 120 L400 80 L350 80 L290 100 L240 70 L195 90 Z" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+                                
+                                <!-- Active Nodes & Regions Highlights -->
+                                
+                                <!-- Nuevo Leon Node (Mty) -->
+                                <g id="state-nuevoleon" class="cursor-pointer group" onclick="highlightState('nuevoleon')">
+                                    <circle cx="440" cy="140" r="45" fill="rgba(59, 130, 246, 0.05)" stroke="rgba(59, 130, 246, 0.2)" stroke-width="1" stroke-dasharray="4 4"/>
+                                    <circle cx="440" cy="140" r="8" fill="#3b82f6" class="animate-pulse"/>
+                                    <circle cx="440" cy="140" r="4" fill="#ffffff"/>
+                                    <text x="440" y="115" fill="#ffffff" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle">Región MTY</text>
+                                </g>
+
+                                <!-- Queretaro Node -->
+                                <g id="state-queretaro" class="cursor-pointer group" onclick="highlightState('queretaro')">
+                                    <circle cx="480" cy="245" r="35" fill="rgba(16, 185, 129, 0.05)" stroke="rgba(16, 185, 129, 0.2)" stroke-width="1" stroke-dasharray="4 4"/>
+                                    <circle cx="480" cy="245" r="8" fill="#10b981" class="animate-pulse"/>
+                                    <circle cx="480" cy="245" r="4" fill="#ffffff"/>
+                                    <text x="480" y="275" fill="#ffffff" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle">Querétaro</text>
+                                </g>
+
+                                <!-- Jalisco Node (Zapopan/Gdl) -->
+                                <g id="state-jalisco" class="cursor-pointer group" onclick="highlightState('jalisco')">
+                                    <circle cx="420" cy="255" r="40" fill="rgba(59, 130, 246, 0.05)" stroke="rgba(59, 130, 246, 0.2)" stroke-width="1" stroke-dasharray="4 4"/>
+                                    <circle cx="420" cy="255" r="8" fill="#3b82f6" class="animate-pulse"/>
+                                    <circle cx="420" cy="255" r="4" fill="#ffffff"/>
+                                    <text x="365" y="260" fill="#ffffff" font-family="Inter" font-size="11" font-weight="600">Zapopan/GDL</text>
+                                </g>
+
+                                <!-- Puebla / Tlaxcala Node -->
+                                <g id="state-puebla" class="cursor-pointer group" onclick="highlightState('puebla')">
+                                    <circle cx="530" cy="275" r="30" fill="rgba(16, 185, 129, 0.05)" stroke="rgba(16, 185, 129, 0.2)" stroke-width="1" stroke-dasharray="4 4"/>
+                                    <circle cx="530" cy="275" r="8" fill="#10b981" class="animate-pulse"/>
+                                    <circle cx="530" cy="275" r="4" fill="#ffffff"/>
+                                    <text x="530" y="315" fill="#ffffff" font-family="Inter" font-size="11" font-weight="600" text-anchor="middle">Puebla</text>
+                                </g>
+
+                                <!-- Veracruz Node (Xalapa/Cordoba/Ver) -->
+                                <g id="state-veracruz" class="cursor-pointer group" onclick="highlightState('veracruz')">
+                                    <circle cx="585" cy="270" r="50" fill="rgba(16, 185, 129, 0.08)" stroke="rgba(16, 185, 129, 0.3)" stroke-width="1.5" stroke-dasharray="4 4"/>
+                                    <circle cx="585" cy="270" r="10" fill="#10b981" class="animate-pulse"/>
+                                    <circle cx="585" cy="270" r="5" fill="#ffffff"/>
+                                    <text x="635" y="275" fill="#ffffff" font-family="Inter" font-size="11" font-weight="600" text-anchor="start">Veracruz & Xalapa</text>
+                                </g>
+                                
+                                <!-- Connection Network Lines -->
+                                <line x1="440" y1="140" x2="480" y2="245" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" stroke-dasharray="5 5"/>
+                                <line x1="420" y1="255" x2="480" y2="245" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" stroke-dasharray="5 5"/>
+                                <line x1="480" y1="245" x2="530" y2="275" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" stroke-dasharray="5 5"/>
+                                <line x1="530" y1="275" x2="585" y2="270" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" stroke-dasharray="5 5"/>
+                            </svg>
+                            
+                            <span class="text-xs text-brand-muted mt-4 block text-center font-mono">
+                                *Haz click en los nodos para ver el rendimiento regional del equipo comercial.
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades y Stack -->
+        <section id="skills" class="py-16 md:py-24 scroll-mt-24">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-semibold text-brand-success uppercase tracking-widest block">COMPETENCIAS Y FORMACIÓN</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Pilares de Estrategia & Formación</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-brand-accent to-brand-success mx-auto rounded-full"></div>
+                <p class="text-gray-400 text-sm md:text-base">
+                    Especialización técnica, fundamentos de comunicación estratégica y competencias ejecutivas aplicadas a la rentabilidad digital.
+                </p>
+            </div>
+
+            <!-- Tab Content (Habilidades | Educación y Herramientas) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Habilidades Directivas (Col Span 7) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <h3 class="font-display font-bold text-xl text-white border-b border-white/5 pb-3">Competencias Directivas</h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Skill 1 -->
+                        <div class="glass-panel p-5 rounded-2xl glow-hover transition space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-brand-accent text-lg">
+                                <i class="fa-solid fa-handshake-angle"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-base">Relaciones Públicas</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Desarrollo de alianzas corporativas de nivel C-level, representación institucional, gestión de referencias profesionales y vinculación con medios nacionales.
+                            </p>
+                        </div>
+
+                        <!-- Skill 2 -->
+                        <div class="glass-panel p-5 rounded-2xl glow-hover transition space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brand-success text-lg">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-base">Estrategia Digital (Paid/Organic)</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Campañas avanzadas en Facebook Ads, Instagram Ads e inversión optimizada. Planificación de pautas basadas en leads comerciales con CVR óptimo.
+                            </p>
+                        </div>
+
+                        <!-- Skill 3 -->
+                        <div class="glass-panel p-5 rounded-2xl glow-hover transition space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-brand-accent text-lg">
+                                <i class="fa-solid fa-people-group"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-base">Liderazgo de Equipos</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Dirección de equipos numerosos (16 CMs en Auto y Varo, 7 auxiliares en DSN Creativo). Definición y seguimiento diario de metas de venta y leads.
+                            </p>
+                        </div>
+
+                        <!-- Skill 4 -->
+                        <div class="glass-panel p-5 rounded-2xl glow-hover transition space-y-3">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brand-success text-lg">
+                                <i class="fa-solid fa-film"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-base">Producción y Edición de Contenido</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">
+                                Fotografía digital, producción de audio, video y creación de reels publicitarios. Manejo de software de edición y diseño (Photoshop/Illustrator).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educacion y Certificados (Col Span 5) -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="font-display font-bold text-xl text-white border-b border-white/5 pb-3">Formación y Certificados</h3>
+                    
+                    <div class="glass-panel p-6 rounded-2xl space-y-6">
+                        <!-- Education item 1 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="text-brand-success mt-1"><i class="fa-solid fa-graduation-cap text-lg"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white">Licenciatura en Publicidad y Relaciones Públicas</h4>
+                                <span class="text-xs text-brand-muted block">Universidad Veracruzana • Graduado en 2023</span>
+                            </div>
+                        </div>
+
+                        <!-- Education item 2 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="text-brand-success mt-1"><i class="fa-solid fa-award text-lg"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white">Diplomado en Marketing Digital en Redes Sociales</h4>
+                                <span class="text-xs text-brand-muted block">Enfoque comercial y conversión de ventas para negocios.</span>
+                            </div>
+                        </div>
+
+                        <!-- Education item 3 -->
+                        <div class="flex items-start space-x-3">
+                            <div class="text-brand-success mt-1"><i class="fa-solid fa-certificate text-lg"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white">Curso Presencial en Publicidad Digital Avanzada</h4>
+                                <span class="text-xs text-brand-muted block">Optimización de campañas y presupuestos. Impartido por Veronica Gómez.</span>
+                            </div>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="border-t border-white/5 my-4"></div>
+
+                        <!-- Tools and Languages list -->
+                        <div class="space-y-4">
+                            <div>
+                                <span class="text-xs font-semibold text-brand-muted block mb-2 uppercase">Idiomas</span>
+                                <div class="flex justify-between items-center bg-white/5 px-3 py-2 rounded-lg border border-white/5 text-sm">
+                                    <span>Inglés</span>
+                                    <span class="text-brand-success font-semibold">Categoría B2 (Intermedio-Avanzado)</span>
+                                </div>
+                            </div>
+
+                            <div>
+                                <span class="text-xs font-semibold text-brand-muted block mb-2 uppercase">Herramientas y Software</span>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-2.5 py-1 bg-brand-dark rounded text-xs border border-white/5">Meta Ads Manager</span>
+                                    <span class="px-2.5 py-1 bg-brand-dark rounded text-xs border border-white/5">Adobe Photoshop</span>
+                                    <span class="px-2.5 py-1 bg-brand-dark rounded text-xs border border-white/5">Adobe Premiere</span>
+                                    <span class="px-2.5 py-1 bg-brand-dark rounded text-xs border border-white/5">Microsoft Office Excel</span>
+                                    <span class="px-2.5 py-1 bg-brand-dark rounded text-xs border border-white/5">CRM & Funnel Automation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA & Contact Section -->
+        <section id="contact" class="py-16 md:py-24 scroll-mt-24">
+            <div class="glass-panel rounded-3xl p-8 md:p-12 relative overflow-hidden">
+                <!-- Background visual decoration -->
+                <div class="absolute bottom-[-10%] right-[-10%] w-[300px] h-[300px] rounded-full bg-emerald-500/10 blur-[80px] -z-10"></div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left message -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-xs font-semibold text-brand-success uppercase tracking-widest block">CONTACTO DIRECTO</span>
+                        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-white">¿Buscas escalar tu operación digital?</h2>
+                        <p class="text-gray-300 text-sm md:text-base leading-relaxed font-light">
+                            Si necesitas un líder enfocado en rentabilidad financiera para dirigir tu pauta digital, optimizar tu captación de leads o reestructurar tus equipos comerciales, agenda una llamada ejecutiva.
+                        </p>
+                        
+                        <div class="space-y-4 pt-4">
+                            <a href="mailto:cc101luis@hotmail.com" class="flex items-center space-x-3 text-sm hover:text-brand-success transition text-gray-300">
+                                <span class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white"><i class="fa-solid fa-envelope"></i></span>
+                                <div>
+                                    <span class="block text-[10px] text-brand-muted uppercase">Correo Principal</span>
+                                    <span>cc101luis@hotmail.com</span>
+                                </div>
+                            </a>
+                            <a href="tel:522284090496" class="flex items-center space-x-3 text-sm hover:text-brand-success transition text-gray-300">
+                                <span class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white"><i class="fa-solid fa-phone"></i></span>
+                                <div>
+                                    <span class="block text-[10px] text-brand-muted uppercase">Celular Directo</span>
+                                    <span>+52 (228) 409-0496</span>
+                                </div>
+                            </a>
+                            <div class="flex items-center space-x-3 text-sm text-gray-300">
+                                <span class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white"><i class="fa-solid fa-location-dot"></i></span>
+                                <div>
+                                    <span class="block text-[10px] text-brand-muted uppercase">Ubicación</span>
+                                    <span>Xalapa, Veracruz / Cobertura Nacional</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social and CV block -->
+                        <div class="flex space-x-4 pt-4">
+                            <a href="https://www.linkedin.com/in/luis-angel-rivera-pozos" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-lg bg-white/5 hover:bg-brand-accent hover:text-white transition flex items-center text-sm font-semibold border border-white/10">
+                                <i class="fa-brands fa-linkedin mr-2 text-base"></i> LinkedIn
+                            </a>
+                            <a href="Curriculum_Luis_Rivera_Pozos.pdf" download="Curriculum_Luis_Rivera_Pozos.pdf" class="px-5 py-3 rounded-lg bg-white/5 hover:bg-brand-success hover:text-brand-dark transition flex items-center text-sm font-semibold border border-white/10">
+                                <i class="fa-solid fa-file-pdf mr-2 text-base"></i> Descargar CV
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-7">
+                        <form id="contact-form" class="space-y-4 bg-brand-dark/40 p-6 rounded-2xl border border-white/5" onsubmit="handleFormSubmit(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="space-y-2">
+                                    <label for="name" class="text-xs text-brand-muted uppercase font-semibold">Nombre Completo</label>
+                                    <input type="text" id="name" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-brand-success text-white transition">
+                                </div>
+                                <div class="space-y-2">
+                                    <label for="company" class="text-xs text-brand-muted uppercase font-semibold">Empresa / Proyecto</label>
+                                    <input type="text" id="company" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-brand-success text-white transition">
+                                </div>
+                            </div>
+                            
+                            <div class="space-y-2">
+                                <label for="email" class="text-xs text-brand-muted uppercase font-semibold">Correo Electrónico de Contacto</label>
+                                <input type="email" id="email" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-brand-success text-white transition">
+                            </div>
+
+                            <div class="space-y-2">
+                                <label for="budget" class="text-xs text-brand-muted uppercase font-semibold">Rango de Presupuesto Mensual</label>
+                                <select id="budget" class="w-full bg-brand-dark border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-brand-success text-white transition">
+                                    <option value="50-100k">$50,000 - $100,000 MXN</option>
+                                    <option value="100-200k">$100,000 - $200,000 MXN</option>
+                                    <option value="200k+">Más de $200,000 MXN</option>
+                                </select>
+                            </div>
+
+                            <div class="space-y-2">
+                                <label for="message" class="text-xs text-brand-muted uppercase font-semibold">Mensaje o Requerimiento</label>
+                                <textarea id="message" rows="4" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-brand-success text-white transition resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-lg bg-gradient-to-r from-brand-success to-emerald-600 text-brand-dark font-bold hover:shadow-lg hover:shadow-emerald-500/20 transition-all duration-300">
+                                Enviar Solicitud de Reunión <i class="fa-solid fa-paper-plane ml-2"></i>
+                            </button>
+                            
+                            <div id="form-success" class="hidden p-3 bg-emerald-500/10 border border-emerald-500/20 text-brand-success text-xs rounded-lg text-center font-medium mt-2">
+                                ¡Mensaje enviado con éxito! Nos comunicaremos a la brevedad.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-12 glass-panel mt-16">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
+            <div class="text-center md:text-left">
+                <span class="font-display font-bold text-lg">Luis Angel Rivera Pozos</span>
+                <p class="text-xs text-brand-muted mt-1">&copy; 2026. Todos los derechos reservados. Orientado a la Rentabilidad y Crecimiento de Negocios.</p>
+            </div>
+            
+            <div class="flex space-x-6 text-sm text-brand-muted">
+                <a href="#hero" class="hover:text-brand-success transition">Inicio</a>
+                <a href="#metrics" class="hover:text-brand-success transition">Métricas</a>
+                <a href="#timeline" class="hover:text-brand-success transition">Trayectoria</a>
+                <a href="#success-cases" class="hover:text-brand-success transition">Casos</a>
+                <a href="#skills" class="hover:text-brand-success transition">Habilidades</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts Section -->
+    <script>
+        // Mobile menu toggle logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu on link clicks
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact form submission simulator
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const formSuccess = document.getElementById('form-success');
+            formSuccess.classList.remove('hidden');
+            document.getElementById('contact-form').reset();
+            setTimeout(() => {
+                formSuccess.classList.add('hidden');
+            }, 6000);
+        }
+
+        // Region highlights and interactive SVG Map popup
+        const regionData = {
+            nuevoleon: {
+                title: "Región Nuevo León (Monterrey)",
+                desc: "Inversión publicitaria mensual promedio de $35,000 MXN. Gestión de 2 sucursales físicas principales (Terranova y Centro) coordinando campañas de captación de crédito."
+            },
+            queretaro: {
+                title: "Región Querétaro & San Juan del Río",
+                desc: "Inversión mensual controlada de $25,000 MXN en pauta digital. Gestión de 3 sucursales. Conversiones comerciales fluidas y automatización del primer contacto de leads."
+            },
+            jalisco: {
+                title: "Región Jalisco (Zapopan / Guadalajara)",
+                desc: "Inversión activa de $15,000 MXN. Expansión regional mediante sucursales físicas y móviles para captar mercado corporativo y automotriz."
+            },
+            puebla: {
+                title: "Región Puebla & Tlaxcala",
+                desc: "Inversión robusta de $40,000 MXN/mes. Dirección y control de metas de 4 sucursales (Puebla 1, Reforma, Cholula, Tlaxcala) liderando la retención de leads comerciales."
+            },
+            veracruz: {
+                title: "Región Veracruz (Sede Principal)",
+                desc: "Inversión estratégica de $55,000 MXN. Centro neurálgico de operaciones con 4 sucursales activas (Xalapa 1, Xalapa 2 Araucarias, Córdoba, Veracruz Puerto) con los mayores retornos netos de inversión de la marca."
+            }
+        };
+
+        function highlightState(stateId) {
+            const widget = document.getElementById('state-widget');
+            const titleEl = document.getElementById('widget-title');
+            const descEl = document.getElementById('widget-desc');
+
+            if (regionData[stateId]) {
+                titleEl.textContent = regionData[stateId].title;
+                descEl.textContent = regionData[stateId].desc;
+                widget.style.opacity = '1';
+                widget.style.pointerEvents = 'auto';
+                
+                // Color glow states
+                document.querySelectorAll('#mexico-map circle').forEach(c => {
+                    c.style.stroke = 'rgba(255,255,255,0.2)';
+                });
+                
+                // Set color of clicked node to bright emerald
+                const activeGroup = document.getElementById('state-' + stateId);
+                if (activeGroup) {
+                    const outerCircle = activeGroup.querySelector('circle:first-child');
+                    if (outerCircle) {
+                        outerCircle.style.stroke = '#10b981';
+                        outerCircle.style.fill = 'rgba(16, 185, 129, 0.15)';
+                    }
+                }
+            }
+            
+            // Auto hide widget after 8 seconds
+            setTimeout(() => {
+                widget.style.opacity = '0';
+                widget.style.pointerEvents = 'none';
+            }, 8000);
+        }
+
+        // Charts configuration once document loads
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. H1 2026 Monthly Trend Chart
+            const ctxMonthly = document.getElementById('monthlyDispersionChart').getContext('2d');
+            new Chart(ctxMonthly, {
+                type: 'line',
+                data: {
+                    labels: ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio'],
+                    datasets: [{
+                        label: 'Dispersado Mensual (MXN)',
+                        data: [4034740.11, 3265897.87, 3317952.19, 2449165.95, 2001884.46, 2913227.67],
+                        backgroundColor: 'rgba(16, 185, 129, 0.08)',
+                        borderColor: '#10b981',
+                        borderWidth: 3,
+                        pointBackgroundColor: '#ffffff',
+                        pointBorderColor: '#10b981',
+                        pointBorderWidth: 2,
+                        pointRadius: 6,
+                        pointHoverRadius: 8,
+                        fill: true,
+                        tension: 0.35
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return ' $' + context.raw.toLocaleString('es-MX', {minimumFractionDigits: 2}) + ' MXN';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.05)'
+                            },
+                            ticks: {
+                                color: '#9ca3af',
+                                callback: function(value) {
+                                    return '$' + (value / 1000000).toFixed(1) + 'M';
+                                }
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            },
+                            ticks: {
+                                color: '#9ca3af',
+                                font: {
+                                    family: 'Space Grotesk',
+                                    weight: 'bold'
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // 2. Placement Type breakdown Doughnut
+            const ctxPlacement = document.getElementById('placementTypeChart').getContext('2d');
+            new Chart(ctxPlacement, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Nuevos', 'Reestructuras', 'Ampliaciones'],
+                    datasets: [{
+                        data: [61260000, 3295473, 2476273],
+                        backgroundColor: [
+                            '#10b981', // Emerald
+                            '#3b82f6', // Blue
+                            '#eab308'  // Yellow
+                        ],
+                        borderColor: '#030712',
+                        borderWidth: 2,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return ' ' + context.label + ': $' + context.raw.toLocaleString('es-MX') + ' MXN';
+                                }
+                            }
+                        }
+                    },
+                    cutout: '75%'
+                }
+            });
+
+            // 3. Branch Breakdown Chart (Junio 2026 breakdown)
+            const ctxBranch = document.getElementById('branchBreakdownChart').getContext('2d');
+            new Chart(ctxBranch, {
+                type: 'bar',
+                data: {
+                    labels: ['Xalapa 1 & 2', 'Monterrey Plazas', 'Veracruz Puerto', 'Puebla Plazas', 'Querétaro Plazas', 'Zapopan / GDL'],
+                    datasets: [{
+                        label: 'Dispersado en Junio (MXN)',
+                        data: [655818.45, 535794.29, 365236.00, 327367.93, 288588.50, 138864.00],
+                        backgroundColor: 'rgba(59, 130, 246, 0.6)',
+                        borderColor: '#3b82f6',
+                        borderWidth: 1.5,
+                        borderRadius: 6,
+                        barPercentage: 0.55
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return ' $' + context.raw.toLocaleString('es-MX', {minimumFractionDigits: 2}) + ' MXN';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.05)'
+                            },
+                            ticks: {
+                                color: '#9ca3af',
+                                callback: function(value) {
+                                    return '$' + (value / 1000).toLocaleString() + 'k';
+                                }
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            },
+                            ticks: {
+                                color: '#9ca3af',
+                                font: {
+                                    weight: '500'
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
